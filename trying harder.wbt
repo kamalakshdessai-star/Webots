@@ -1,0 +1,267 @@
+#VRML_SIM R2023b utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/conveyors/protos/ConveyorBelt.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/universal_robots/protos/UR5e.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/devices/robotiq/protos/Robotiq3fGripper.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/PlasticCrate.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.05054664927382252 -0.03770417797084382 0.9980097350280367 2.356713381183527
+  position 8.199761732256317 -5.719528565379528 1.7110825793429012
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 10 10
+}
+PlasticCrate {
+  translation 2.84 -1.15 1.03242e-06
+  rotation 0 1 0 4.692820414042842e-06
+  name "plastic crate(2)"
+  size 0.6 0.32 0.6
+}
+PlasticCrate {
+  translation 2.84 -0.45 1.03242e-06
+  rotation 0 1 0 4.692820414042842e-06
+  size 0.6 0.32 0.6
+}
+PlasticCrate {
+  translation 2.84 -1.48 1.03242e-06
+  rotation 0 1 0 4.692820414042842e-06
+  name "plastic crate(1)"
+  size 0.6 0.32 0.6
+}
+UR5e {
+  translation 3.2 -0.82 0.6
+  rotation 0 0 -1 -1.5708053071795867
+  controller "ure_can_grasper"
+  controllerArgs [
+    ""
+  ]
+  toolSlot [
+    Camera {
+      translation -0.01 0.06 5.72172e-07
+      rotation 0.7071047811843364 0.7071087811830986 6.835597884704039e-08 3.14159
+      recognitionColors [
+        0 0 1
+        1 0 0
+        0 1 0
+      ]
+      fieldOfView 1
+      recognition Recognition {
+      }
+    }
+    DistanceSensor {
+    }
+    Robotiq3fGripper {
+    }
+  ]
+}
+ConveyorBelt {
+  size 7 0.5 0.6
+  speed 0.16
+}
+Solid {
+  translation 3.2972647953645726 -0.0006488889422025619 0.6484539869306762
+  rotation 0.02997003267560334 0.8210323583597471 -0.5700944339911196 0.00031274118372539666
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 1
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation 0.7672648931149898 -0.00019778255895984922 0.6490982288981362
+  rotation 0.029147770422544985 0.822508413216139 -0.5680055613002956 0.0003139019063930133
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 1
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "solid(1)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation -0.042735134762946075 -5.336136114906879e-05 0.6493057426254668
+  rotation 0.029223637061575523 0.8225056459577549 -0.5680056702221463 0.00031390264840093393
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 1 0 0
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "solid(2)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation -0.9227351650500952 0.00010354068169837485 0.6495311896385504
+  rotation 0.029306009786531636 0.8225026352968909 -0.5680057858156564 0.0003139034563014849
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 1 0
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "solid(3)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation -1.7327351929280512 0.00024796188094120377 0.6497387033671235
+  rotation 0.029381784047390152 0.8224998602092299 -0.5680058896895258 0.00031390420156136704
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 0 1
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "solid(4)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation 1.6272648040910982 -0.0003511243835687641 0.6488795479322548
+  rotation 0.029579548246248553 0.8210363833273283 -0.5701090313074583 0.0003127390672353346
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0 1 0
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "solid(5)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation 2.457264799753965 -0.0004991151526806272 0.648668041565951
+  rotation 0.02977365115014176 0.8210343979461081 -0.5701017866017097 0.000312740113304679
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 1 0 0
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "solid(6)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation 2.9504182788691793 -1.4468978575255391 0.07060809736182479
+  rotation 2.2554705348428824e-06 3.873638658228332e-06 0.9999999999899538 1.1563670707773148
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 1 0 0
+        }
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "solid(7)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation 3.2 -0.8 0.289608
+  rotation -0.01757268713888183 0.3690264299166199 -0.929252761464669 1.2130348594001938e-16
+  children [
+    Shape {
+      appearance Appearance {
+      }
+      geometry Box {
+        size 1 0.35 0.6
+      }
+    }
+  ]
+  name "solid(8)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+    density 100
+    mass 1
+  }
+  locked TRUE
+}
